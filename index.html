@@ -1,0 +1,82 @@
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextFlow Lite</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+button {
+  background: #22c55e;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.result {
+  margin-top: 20px;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>🚀 NextFlow Lite</h1>
+<p>Gerador gratuito para Criadores de Conteúdo</p>
+
+<select id="nicho">
+<option>Fitness</option>
+<option>Beleza</option>
+<option>Empreendedorismo</option>
+<option>Motivação</option>
+</select>
+
+<input type="text" id="tema" placeholder="Digite o tema do conteúdo">
+
+<button onclick="gerar()">Gerar Roteiro</button>
+
+<div class="result" id="resultado"></div>
+</div>
+
+<script>
+function gerar() {
+  let nicho = document.getElementById("nicho").value;
+  let tema = document.getElementById("tema").value;
+
+  let resultado = `
+  🔥 GANCHO:
+  Você ainda está errando nisso sobre ${tema} no nicho de ${nicho}?
+
+  📖 DESENVOLVIMENTO:
+  A maioria das pessoas não entende que ${tema} exige estratégia e consistência.
+  Se você aplicar isso corretamente, seus resultados mudam completamente.
+
+  🚀 CTA:
+  Se isso fez sentido, siga para mais conteúdos sobre ${nicho}.
+  `;
+
+  document.getElementById("resultado").innerHTML = resultado;
+}
+</script>
+
+</body>
+</html>
